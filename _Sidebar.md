@@ -1,3 +1,3 @@
 ### UML Class Diagrams:
 
-* [TcAxis_Tc2_MC2](Home)
+* [TcAxis_Tc2_MC2](UML_Tc2_Axis_Tc_MC2)
